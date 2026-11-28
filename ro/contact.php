@@ -63,6 +63,7 @@
                                     <div class="single-input mt-4">
                                         <textarea required name="message" id="message" class="form--control form-message radius-5" placeholder="Mesajul dumneavoastra..."></textarea>
                                     </div>
+                                    <p class="small mt-3 mb-2">VICEN S.R.L. folosește datele din formular pentru a-ți răspunde. Citește <a href="privacy_policy.php" class="text-decoration-underline">politica de confidențialitate</a> pentru detalii.</p>
                                     <button type="submit" class="submit-btn radius-5 w-100"> Trimite </button>
 
                                     <input type="hidden" name="recaptcha_response" id="recaptchaResponse">

@@ -41,6 +41,7 @@
                     <div class="contact-contents text-center section-title">
                         <h2 class="fw-bold">Rezervare - Hotel Olimp</h2>
                         <div class="section-title-shapes mb-4"></div>
+                        <p class="small mb-3">VICEN S.R.L. folosește datele necesare pentru a procesa și administra rezervarea. Formularul de mai jos este furnizat prin GuestSage. Consultă <a href="privacy_policy.php" class="text-decoration-underline">politica de confidențialitate</a> înainte de a trimite datele.</p>
 
                         <iframe
                             class="iframe booking-iframe"
