@@ -103,7 +103,13 @@
                     b. Cookie-uri de analiza a utilizatorilor
                     Aceste cookie-uri ne informeaza daca un anumit utilizator al paginii de internet a mai
                     vizitat/utilizat aceasta pagina de internet anterior. Aceste cookie-uri sunt utilizate doar in scopuri
-                    statistice.
+                    statistice.<br><br>
+                    Google Analytics măsoară vizitele, paginile consultate și clickurile către pagina de rezervare.
+                    Îl activăm după ce alegi „Acceptă analiza”. Cookie-urile Analytics ale site-ului
+                    (<code>_ga</code> și <code>_ga_*</code>) au o durată de până la șase luni.
+                    Alegerea este memorată în browser și o poți schimba oricând din „Setări cookie-uri”,
+                    în subsolul paginii. Dacă refuzi analiza, site-ul și pagina de rezervare rămân accesibile.
+                    <a href="https://policies.google.com/technologies/partner-sites?hl=ro">Cum folosește Google datele colectate prin serviciile sale</a>.<br><br>
                     c. Cookie-uri pentru geotargetting
                     Aceste cookie-uri sunt utilizate de catre un soft care stabileste tara de provenienta a
                     utilizatorului paginii de internet. Vor fi primite aceleasi reclame indiferent de limba selectata.

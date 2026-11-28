@@ -33,6 +33,10 @@
                                   <a href="cookies_policy.php" class="footer-widget-nav-list-link"> Politica privind Cookies </a>
                               </li>
                               <li class="footer-widget-nav-list-item">
+                                  <button type="button" class="btn btn-link p-0 footer-widget-nav-list-link"
+                                          id="analytics-cookie-settings" aria-controls="analytics-consent" aria-expanded="false">Setări cookie-uri</button>
+                              </li>
+                              <li class="footer-widget-nav-list-item">
                                   <a href="about.php" class="footer-widget-nav-list-link"> Despre Noi </a>
                               </li>
                               <li class="footer-widget-nav-list-item">
@@ -83,6 +87,18 @@
   </div>
 </div>
 </footer>
+
+<section id="analytics-consent" class="position-fixed bottom-0 start-0 m-3 p-3 bg-white text-dark border rounded shadow"
+         style="width: calc(100% - 2rem); max-width: 410px; z-index: 1100;"
+         aria-labelledby="analytics-consent-title" hidden>
+    <h2 id="analytics-consent-title" class="h5">Cookie-uri de analiză</h2>
+    <p class="mb-3">Cu acordul tău, Google Analytics ne ajută să măsurăm vizitele și clickurile pe butonul de rezervare. Poți schimba alegerea din „Setări cookie-uri”.</p>
+    <div class="d-flex flex-wrap gap-2">
+        <button type="button" id="analytics-reject" class="btn btn-outline-dark">Refuză analiza</button>
+        <button type="button" id="analytics-accept" class="btn btn-dark">Acceptă analiza</button>
+    </div>
+</section>
+<script src="assets/js/analytics-consent.js" defer></script>
 
 <!-- back to top area start -->
 <div class="back-to-top">
