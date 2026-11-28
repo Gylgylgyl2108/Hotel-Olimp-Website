@@ -10,6 +10,9 @@ if (is_dir($images_folder)) {
 } else {
     echo "The specified folder does not exist.";
 }
+$pageTitle = 'Hotel Olimp – Cazare în Cluj-Napoca cu parcare gratuită';
+$pageDescription = 'Cauți cazare la preț bun în Cluj-Napoca? Hotel Olimp oferă camere în cartierul Zorilor, parcare gratuită și rezervare directă pe site.';
+
 $hotelStructuredData = <<<'JSON'
 {
     "@context": "https://schema.org",
