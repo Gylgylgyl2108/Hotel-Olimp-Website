@@ -3,6 +3,7 @@
 
     const measurementId = 'G-K5Y4LY4K1E';
     const preferenceKey = 'hotel-olimp-analytics-consent';
+    const noticeVersion = 2;
     const banner = document.getElementById('analytics-consent');
     const settings = document.getElementById('analytics-cookie-settings');
     if (!banner || !settings) return;
@@ -20,7 +21,9 @@
 
     function preference() {
         try {
-            return window.localStorage.getItem(preferenceKey);
+            const entry = JSON.parse(window.localStorage.getItem(preferenceKey));
+            if (entry?.noticeVersion !== noticeVersion || !Number.isFinite(Date.parse(entry.recordedAt))) return null;
+            return entry.choice === 'accepted' || entry.choice === 'rejected' ? entry.choice : null;
         } catch {
             return null;
         }
@@ -65,7 +68,11 @@
     function choose(choice) {
         let saved = false;
         try {
-            window.localStorage.setItem(preferenceKey, choice);
+            window.localStorage.setItem(preferenceKey, JSON.stringify({
+                choice,
+                noticeVersion,
+                recordedAt: new Date().toISOString()
+            }));
             saved = true;
         } catch {
             // Analytics stays off when the choice cannot be saved.

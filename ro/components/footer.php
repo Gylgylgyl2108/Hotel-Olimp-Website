@@ -91,11 +91,13 @@
 <section id="analytics-consent" class="position-fixed bottom-0 start-0 m-3 p-3 bg-white text-dark border rounded shadow"
          style="width: calc(100% - 2rem); max-width: 410px; z-index: 1100;"
          aria-labelledby="analytics-consent-title" hidden>
-    <h2 id="analytics-consent-title" class="h5">Cookie-uri de analiză</h2>
-    <p class="mb-3">Cu acordul tău, Google Analytics ne ajută să măsurăm vizitele și clickurile pe butonul de rezervare. Poți schimba alegerea din „Setări cookie-uri”.</p>
+    <h2 id="analytics-consent-title" class="h5">Cookie-uri și date de analiză</h2>
+    <p class="mb-2">Cu acordul tău, VICEN S.R.L. folosește Google Analytics pentru statistici despre paginile vizitate și clickurile pe „Rezervă acum”. Poți rezerva și dacă refuzi analiza. Îți poți retrage acordul oricând din „Setări cookie-uri”, în subsolul paginii.</p>
+    <p class="mb-3"><a href="privacy_policy.php" class="text-decoration-underline">Politica de confidențialitate</a>
+        <span aria-hidden="true"> · </span><a href="cookies_policy.php" class="text-decoration-underline">Politica privind cookie-urile</a></p>
     <div class="d-flex flex-wrap gap-2">
         <button type="button" id="analytics-reject" class="btn btn-outline-dark">Refuză analiza</button>
-        <button type="button" id="analytics-accept" class="btn btn-dark">Acceptă analiza</button>
+        <button type="button" id="analytics-accept" class="btn btn-outline-dark">Acceptă analiza</button>
     </div>
 </section>
 <script src="assets/js/analytics-consent.js" defer></script>
