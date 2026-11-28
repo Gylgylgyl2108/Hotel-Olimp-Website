@@ -86,6 +86,11 @@
             visibility: hidden !important;
         }
      </style>
+<?php if (isset($hotelStructuredData)): ?>
+    <script type="application/ld+json">
+<?= $hotelStructuredData ?>
+    </script>
+<?php endif; ?>
 </head>
 <body>
 <?php require_once "../preturi.php" ?>
