@@ -10,11 +10,23 @@ if (is_dir($images_folder)) {
 } else {
     echo "The specified folder does not exist.";
 }
+$hotelStructuredData = <<<'JSON'
+{
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Hotel Olimp",
+    "url": "https://www.hotel-olimp.ro/ro/",
+    "telephone": "+40740116699",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Strada Observatorului 82–86",
+        "addressLocality": "Cluj-Napoca",
+        "addressCountry": "RO"
+    }
+}
+JSON;
 ?>
 
-<!DOCTYPE html>
-<html lang="ro">
-<head>
 <!-- Header -->
     <?php require_once "./components/header.php" ?>
     <!-- Header end -->
