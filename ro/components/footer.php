@@ -5,7 +5,7 @@
           <div class="footer-wrapper pat-50 pab-50">
               <div class="footer-contents center-text">
                   <div class="footer-contents-logo">
-                      <h3 class="footer-contents-logo-title text-white"> <a href="index.php"> Hotel Olimp </a> </h3>
+                      <h3 class="footer-contents-logo-title text-white"> <a href="/ro/"> Hotel Olimp </a> </h3>
                       <p class="footer-contents-logo-para mt-3"> Inchiriati o camera la Hotelul Olimp din Cluj-Napoca si bucurati-va de o experienta unica de ospitalitate, confort si servicii de inalta calitate. <strong>Va asteptam cu drag!</strong> </p>
                   </div>
                   <div class="footer-widget widget">
