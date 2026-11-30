@@ -1,3 +1,7 @@
+<?php
+$pageTitle = 'Camere și tarife în Cluj-Napoca | Hotel Olimp';
+$pageDescription = 'Vezi camerele single, duble, twin, triple și de familie de la Hotel Olimp, în cartierul Zorilor. Consultă fotografiile și tarifele pe noapte.';
+?>
 <!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -10,7 +14,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <div class="breadcrumb-contents">
-                        <h4 class="breadcrumb-contents-title"> Camere </h4>
+                        <h1 class="breadcrumb-contents-title">Camere la Hotel Olimp</h1>
                         <ul class="breadcrumb-contents-list list-style-none">
                             <li class="breadcrumb-contents-list-item"> <a href="index.php" class="breadcrumb-contents-list-item-link"> Acasa </a> </li>
                             <li class="breadcrumb-contents-list-item"> Camere </li>

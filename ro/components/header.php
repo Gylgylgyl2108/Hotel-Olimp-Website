@@ -38,14 +38,14 @@ $canonicalUrl = $canonicalPath !== null ? 'https://www.hotel-olimp.ro' . $canoni
     />
     <meta
       property="og:description"
-      content="Descoperiți confortul la Hotelul nostru din Cluj-Napoca, pe strada Observatorului. Camere spațioase, locație ideală pentru atracții precum Gradina Botanica. Rezervați acum pentru o ședere perfectă!"
+      content="<?= htmlspecialchars($pageDescription ?? 'Descoperiți confortul la Hotelul nostru din Cluj-Napoca, pe strada Observatorului. Camere spațioase, locație ideală pentru atracții precum Gradina Botanica. Rezervați acum pentru o ședere perfectă!', ENT_QUOTES, 'UTF-8') ?>"
     />
     <meta property="og:type" content="website" />
 <?php if ($canonicalUrl !== null): ?>
     <link rel="canonical" href="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>">
     <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>" />
 <?php endif; ?>
-    <meta property="og:title" content="Hotel Olimp - Cluj Napoca" />
+    <meta property="og:title" content="<?= htmlspecialchars($pageTitle ?? 'Hotel Olimp - Cluj Napoca', ENT_QUOTES, 'UTF-8') ?>" />
     <title><?= htmlspecialchars($pageTitle ?? 'Hotel Olimp - Cluj Napoca', ENT_QUOTES, 'UTF-8') ?></title>
 
     <!-- favicon -->
