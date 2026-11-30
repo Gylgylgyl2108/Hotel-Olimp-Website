@@ -1,3 +1,6 @@
+<?php
+$bookingEngineUrl = 'https://be.guestsage.com/en/3edfc886-ae58-434c-acb6-b9e6a1ca636e';
+?>
 <!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -43,9 +46,13 @@
                         <div class="section-title-shapes mb-4"></div>
                         <p class="small mb-3">VICEN S.R.L. folosește datele necesare pentru a procesa și administra rezervarea. Formularul de mai jos este furnizat prin GuestSage. Consultă <a href="privacy_policy.php" class="text-decoration-underline">politica de confidențialitate</a> înainte de a trimite datele.</p>
 
+                        <p class="mb-3">
+                            <a href="<?= $bookingEngineUrl ?>" class="text-decoration-underline">Deschide motorul de rezervări GuestSage</a>
+                        </p>
+
                         <iframe
                             class="iframe booking-iframe"
-                            src=""
+                            data-src="<?= $bookingEngineUrl ?>"
                             id="zarezerwuj"
                             title="Motor de rezervări Hotel Olimp"
                             style="overflow: hidden; width: 100%; border: none"
@@ -63,7 +70,7 @@
                 var iframe = document.getElementById("zarezerwuj");
 
                 // GuestSage nu oferă momentan traducere în limba română.
-                iframe.src = "https://be.guestsage.com/en/3edfc886-ae58-434c-acb6-b9e6a1ca636e";
+                iframe.src = iframe.dataset.src;
 
                 iFrameResize(
                     { log: false, autoResize: true, sizeWidth: false },
