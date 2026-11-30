@@ -1,3 +1,7 @@
+<?php
+$pageTitle = 'Restaurant Homemade Happiness | Hotel Olimp Cluj-Napoca';
+$pageDescription = 'Descoperă restaurantul Homemade Happiness de la Hotel Olimp, pe strada Observatorului, în Cluj-Napoca. Vezi fotografii din restaurant.';
+?>
 <!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -10,7 +14,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <div class="breadcrumb-contents">
-                        <h4 class="breadcrumb-contents-title"> Restaurant </h4>
+                        <h1 class="breadcrumb-contents-title">Restaurantul Hotel Olimp</h1>
                         <ul class="breadcrumb-contents-list list-style-none">
                             <li class="breadcrumb-contents-list-item"> <a href="index.php" class="breadcrumb-contents-list-item-link"> Acasa </a> </li>
                             <li class="breadcrumb-contents-list-item"> Restaurant </li>

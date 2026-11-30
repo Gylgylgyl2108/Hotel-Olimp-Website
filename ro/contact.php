@@ -1,3 +1,7 @@
+<?php
+$pageTitle = 'Contact și adresă în Cluj-Napoca | Hotel Olimp';
+$pageDescription = 'Găsește Hotel Olimp pe strada Observatorului 82–86, în cartierul Zorilor. Vezi harta, numărul de telefon și formularul de contact.';
+?>
 <!DOCTYPE html>
 <html lang="ro">
 <script src="https://www.google.com/recaptcha/api.js?render=6LeS_3MpAAAAAJFGCoV3kkAyT3eoKDA3fJnZypMc"></script>
@@ -19,7 +23,7 @@
             <div class="row2">
                 <div class="col-lg-12">
                     <div class="breadcrumb-contents">
-                        <h4 class="breadcrumb-contents-title"> Contacteaza-ne </h4>
+                        <h1 class="breadcrumb-contents-title">Contact Hotel Olimp</h1>
                         <ul class="breadcrumb-contents-list list-style-none">
                             <li class="breadcrumb-contents-list-item"> <a href="index.php" class="breadcrumb-contents-list-item-link"> Acasa </a> </li>
                             <li class="breadcrumb-contents-list-item"> Contacteaza-ne </li>

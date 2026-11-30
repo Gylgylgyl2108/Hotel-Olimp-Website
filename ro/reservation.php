@@ -1,3 +1,7 @@
+<?php
+$pageTitle = 'Rezervări online în Cluj-Napoca | Hotel Olimp';
+$pageDescription = 'Verifică disponibilitatea și tarifele pentru datele sejurului tău și rezervă direct la Hotel Olimp, în cartierul Zorilor din Cluj-Napoca.';
+?>
 <!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -11,9 +15,7 @@
                 <div class="row">
                     <div class="col-lg-12">
                         <div class="breadcrumb-contents">
-                            <h4 class="breadcrumb-contents-title">
-                                Rezervare online
-                            </h4>
+                            <h1 class="breadcrumb-contents-title">Rezervare online la Hotel Olimp</h1>
                             <ul class="breadcrumb-contents-list list-style-none">
                                 <li class="breadcrumb-contents-list-item">
                                     <a
