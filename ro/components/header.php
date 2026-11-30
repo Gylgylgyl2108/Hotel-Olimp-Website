@@ -167,22 +167,12 @@ $canonicalUrl = $canonicalPath !== null ? 'https://www.hotel-olimp.ro' . $canoni
                     <li><a href="apartament_zorilor_cactus.php" class="notranslate">Apartament Zorilor Cactus</a></li>
                 </ul>
             </li>
+              <li><a href="/en/index.html" lang="en" hreflang="en" translate="no" class="notranslate">English</a></li>
           </ul>
           <div class="flex flex-center m-4"><div id="google_translate_element"></div></div>
       </div>
       <div class="navbar-right-content show-nav-content">
         
-        <!-- <div class="dropdown border rounded">
-            <button class="btn btn-lg dropdown-toggle text-black" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
-                <img class="flag-icon me-1" src="assets/flags/ro.svg" alt="">
-                <span>Română</span>
-            </button>
-            <ul class="dropdown-menu w-100" aria-labelledby="dropdownMenuButton1">
-                <li>
-                    <a class="dropdown-item" href="../z_en/index.html"><img class="flag-icon me-1" src="assets/flags/gb.svg" alt=""> <span cls>Engleză</span> </a>
-                </li>
-            </ul>
-        </div> -->
         <div class="single-right-content">
             <div class="navbar-right-flex">
                 <div class="btn-wrapper">
