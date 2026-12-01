@@ -84,7 +84,7 @@ JSON;
                                 <i class="las la-thumbs-up"></i>
                             </div>
                             <div class="single-why-two-contents">
-                                <h4 class="single-why-two-contents-title"><a href="/ro/reservation">Rezervare directă pe site</a></h4>
+                                <h4 class="single-why-two-contents-title"><a href="/ro/reservation.php">Rezervare directă pe site</a></h4>
                                 <p class="single-why-two-contents-para mt-2">Verifică disponibilitatea și rezervă imediat, direct pe site-ul hotelului.</p>
                             </div>
                         </div>
