@@ -167,7 +167,6 @@ $canonicalUrl = $canonicalPath !== null ? 'https://www.hotel-olimp.ro' . $canoni
                     <li><a href="apartament_zorilor_cactus.php" class="notranslate">Apartament Zorilor Cactus</a></li>
                 </ul>
             </li>
-              <li><a href="/en/index.html" lang="en" hreflang="en" translate="no" class="notranslate">English</a></li>
           </ul>
           <div class="flex flex-center m-4"><div id="google_translate_element"></div></div>
       </div>
