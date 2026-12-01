@@ -84,7 +84,7 @@ JSON;
                                 <i class="las la-thumbs-up"></i>
                             </div>
                             <div class="single-why-two-contents">
-                                <h4 class="single-why-two-contents-title"><a href="#">Rezervare directă pe site</a></h4>
+                                <h4 class="single-why-two-contents-title"><a href="/ro/reservation.php">Rezervare directă pe site</a></h4>
                                 <p class="single-why-two-contents-para mt-2">Verifică disponibilitatea și rezervă imediat, direct pe site-ul hotelului.</p>
                             </div>
                         </div>
@@ -97,7 +97,7 @@ JSON;
                                 <i class="las la-star"></i>
                             </div>
                             <div class="single-why-two-contents">
-                                <h4 class="single-why-two-contents-title"><a href="#">Peste 1.000 de recenzii pozitive</a></h4>
+                                <h4 class="single-why-two-contents-title">Peste 1.000 de recenzii pozitive</h4>
 <p class="single-why-two-contents-para mt-2">Mii de oaspeți ne-au ales pentru confort, locație și ospitalitate.</p>
                             </div>
                         </div>
